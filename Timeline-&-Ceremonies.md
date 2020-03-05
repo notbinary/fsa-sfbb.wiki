@@ -1,25 +1,20 @@
 # Timeline
 ## Start
-DD MM YYYY
+02 03 2020
 ## Duration
-X weeks
+6 weeks
 ## End
-DD MM YYYY
+10 04 2020
 ## Sprint cycles
-Weekly / Fortnightly
+Weekly 
 
 # Ceremonies
 ## Daily stand-up
-Weekdays, HH:MM - HH:MM
-
-@ ...
+Weekdays, 10:00 - 10:15
 
 ## Show & tell
-Thursday, HH:MM - HH:MM
-
-@ ...
+Tuesdays, 13:00 - 13:45
+@ https://whereby.com/fsa-sfbb
 
 ## Retrospective & sprint planning
-Thursday, HH:MM - HH:MM 
-
-@ ...
+Tuesdays, 15:00 - 16:00
