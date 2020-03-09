@@ -25,7 +25,6 @@
 - [Policy overview](Policy-overview)
 
 **Users**
-- [User personas & segments](User-personas-&-segments)
 - [User needs](User-needs)
 - [User journey map](User-journey-map)
 - [User pain & opportunities](User-pain-&-opportunities)
