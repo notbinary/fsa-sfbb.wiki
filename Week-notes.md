@@ -1,9 +1,1 @@
-## S1:E1 (dd/mm/yy - dd/mm/yy)
-
-### This week
-
-...
- 
-### Next week
-
-...
+You can find all the weeknotes for this Discovery and all the Notbinary discoveries [here](https://github.com/notbinary/fsa-weeknotes/wiki)
