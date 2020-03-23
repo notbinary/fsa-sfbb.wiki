@@ -1,1 +1,0 @@
-To explore how the SFBB service is performing, the user experience and the viability of how technology could enable improvements to the delivery of the service
