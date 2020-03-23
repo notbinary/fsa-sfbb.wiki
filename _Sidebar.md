@@ -9,8 +9,6 @@
 - [Week notes](Week-notes)
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
-- [Recommendations](Recommendations)
-- [Moving to Alpha](Moving-to-alpha)
 
 **Service**
 - [Business landscape](Business-landscape)
@@ -30,7 +28,6 @@
 
 **Recommendations**
 - [Recommendations](Recommendations)
-- [Next Steps](Next-steps)
 - [Alpha considerations](Alpha-considerations)
 
 **How to guides**
