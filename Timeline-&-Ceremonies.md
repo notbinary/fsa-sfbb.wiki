@@ -2,9 +2,11 @@
 ## Start
 02 03 2020
 ## Duration
-6 weeks
+7 weeks
 ## End
-10 04 2020
+TBD
+## Paused
+24th March 2020
 ## Sprint cycles
 Weekly 
 
