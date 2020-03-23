@@ -2,7 +2,7 @@
 - [Executive summary](Home)
 - [Methodology](Methodology)
 - [Timeline & ceremonies](Timeline-&-ceremonies)
-- [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
+- [Problem statement, goal and scope](Problem-statement,-goal-&-scope)
 - [Team](Team)
 - [Principles](Principles)
 - [Working open](Working-open)
