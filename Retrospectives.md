@@ -4,7 +4,7 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 
 [FunRetro](https://funretro.io/) is a great tool for disbursed teams.
 
-## Sprint 1 (dd/mm/yy - dd/mm/yy)
+## Sprint 1 (02/03/20 - 10/03/20)
 
 ### Happy
 
@@ -14,7 +14,7 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 
 ![Uploaded file](uploads/Screenshot_2020-03-10_at_16.00.05.png)
 
-## Sprint 2 (dd/mm/yy - dd/mm/yy)
+## Sprint 2 (11/03/20 - 17/03/20)
 
 ### Happy
 
