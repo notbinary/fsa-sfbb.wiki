@@ -6,6 +6,6 @@ We created a plan to help plan and support the research throughout the Discovery
 
 **Note** - this is a live document at the time of the discovery being paused. It should therefore be used to help shape and inform the remaining user research prior to the discovery being completed. 
 
-[Uploaded file](uploads/Research_plan_1.xlsx)
+[Research plan](uploads/Research_plan_1.xlsx)
 
 
