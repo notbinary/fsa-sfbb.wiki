@@ -13,7 +13,6 @@
 
 **Service**
 - [Business landscape](Business-landscape)
-- [Pain points & opportunities](Pain-points-&-opportunities)
 
 **Research**
 - [Research plan](Research-plan)
