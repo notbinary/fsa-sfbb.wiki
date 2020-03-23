@@ -18,7 +18,7 @@
 - [Service pain & opportunities](Service-pain-&-opportunities)
 
 **Research**
-- [Research matrix](Research-matrix)
+- [Research plan](Research-matrix)
 - [Discussion guides](Stakeholder-interviews-plus-discussion-guides)
 - [Interview schedule](Interview-schedule)
 
