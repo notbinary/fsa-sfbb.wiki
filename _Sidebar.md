@@ -9,6 +9,7 @@
 - [Week notes](Week-notes)
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
+- [Pausing the Discovery](Pausing-the-Discovery)
 
 **Service**
 - [Business landscape](Business-landscape)
