@@ -13,9 +13,8 @@
 - [Moving to Alpha](Moving-to-alpha)
 
 **Service**
-- [Service overview and context](Service-overview-and-context)
-- [Service experience blueprint](Service-experience-blueprint)
-- [Service pain & opportunities](Service-pain-&-opportunities)
+- [Business landscape](Business-landscape)
+- [Pain points & opportunities](Pain-points-&-opportunities)
 
 **Research**
 - [Research plan](Research-plan)
@@ -26,24 +25,6 @@
 - [User needs](User-needs)
 - [User journey map](User-journey-map)
 - [User pain & opportunities](User-pain-&-opportunities)
-
-**Operations**
-- [Volumes & metrics](Volumes-&-metrics)
-- [Service process](Service-process)
-- [Service capabilities](Service-capabilities)
-- [Operations pain & opportunities](Operations-pain-&-opportunities)
-
-**Technology**
-- [Technology overview](Technology-overview)
-- [Technology assets](Technology-assets)
-- [Common components](Common-components)
-- [Technology pain & opportunities](Technology-pain-&-opportunities)
-
-**Data**
-- [Data assets](Data-assets)
-- [Data flow](Data-flow)
-- [Privacy Impact Assessment](Privacy-impact-assessment)
-- [Data pain & opportunities](Data-pain-&-opportunities)
 
 **How to guides**
 - [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
