@@ -26,6 +26,13 @@
 - [User journey map](User-journey-map)
 - [User pain & opportunities](User-pain-&-opportunities)
 
+**Analysis**
+
+**Recommendations**
+- [Recommendations](Recommendations)
+- [Next Steps](Next-steps)
+- [Alpha considerations](Alpha-considerations)
+
 **How to guides**
 - [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - [How to clone this wiki](How-to-clone-this-wiki)
