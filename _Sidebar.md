@@ -13,16 +13,14 @@
 - [Moving to Alpha](Moving-to-alpha)
 
 **Service**
-- [Service overview](Service-overview)
-- [Service context](Service-context)
-- [Governance overview](Governance-overview)
-- [Mission, vision & goals](Mission,-vision-&-goals)
+- [Service overview and context](Service-overview-and-context)
 - [Service experience blueprint](Service-experience-blueprint)
 - [Service pain & opportunities](Service-pain-&-opportunities)
 
-**Policy & legislation**
-- [Legislation overview](Legislation-overview)
-- [Policy overview](Policy-overview)
+**Research**
+- [Research matrix](Research-matrix)
+- [Discussion guides](Stakeholder-interviews-plus-discussion-guides)
+- [Interview schedule](Interview-schedule)
 
 **Users**
 - [User needs](User-needs)
