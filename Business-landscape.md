@@ -25,4 +25,7 @@ Key outputs were as follows:
 
 ![Uploaded file](uploads/Measures_of_success.jpg)
 
+The full output from the session can be viewed ![here](uploads/Business_Landscape_workshop_1.jpg)
+
+
 
