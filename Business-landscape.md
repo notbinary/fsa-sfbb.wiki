@@ -13,7 +13,16 @@ Key areas covered were:
 
 Key outputs were as follows:
 
-### Understanding the problem space
+### 1. Understanding the problem space
 
 ![Uploaded file](uploads/Problem_space_1.jpg)
+
+### 2. The existing process
+
+![Uploaded file](uploads/FSA__Making_food_safer_better_business.png)
+
+### 3. Success measures
+
+![Uploaded file](uploads/Measures_of_success.jpg)
+
 
