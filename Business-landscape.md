@@ -10,3 +10,10 @@ Key areas covered were:
 * Communication 
 * Mapping out the existing process 
 * Establishing success measures 
+
+Key outputs were as follows:
+
+### Understanding the problem space
+
+![Uploaded file](uploads/Problem_space_1.jpg)
+
