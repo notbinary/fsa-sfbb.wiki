@@ -25,6 +25,9 @@
 - [Local authority sessions](Local-authority-sessions)
 - [FBO interviews](FBO-interviews)
 - [Trade Association interviews](Trade-Association-interviews)
+- [Digital uptake](Digital-uptake)
+- [Content analysis](Content-analysis)
+- [Social media analysis](Social-media-analysis)
 
 **Recommendations**
 - [Recommendations](Recommendations)
