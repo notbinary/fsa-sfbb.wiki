@@ -37,3 +37,7 @@
 - [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - [How to clone this wiki](How-to-clone-this-wiki)
 - [How to insert a picture or file](How-to-insert-a-picture-or-file)
+
+**Link to all Notbinary discoveries**
+
+- [Home page](https://github.com/notbinary/fsa-discoveries-hub/wiki)
